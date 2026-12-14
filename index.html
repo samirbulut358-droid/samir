@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VISIT TOKIO — Travel & Tours</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Noto+Sans+SC:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- 1. Hero & Header -->
+    <header id="top" class="hero-section">
+        <div class="top-bar">
+            <a href="#top" class="brand-logo">
+                <span class="red-circle" aria-hidden="true"></span>
+                <span class="brand-text">TRAVEL</span>
+            </a>
+
+            <nav class="main-nav" aria-label="Primary Navigation">
+                <a href="#tours">ПОПУЛЯРНЫЕ ТУРЫ</a>
+                <a href="#matsuri">СЕРВИС</a>
+                <a href="#tours">ТУРЫ</a>
+                <a href="#gallery">ГАЛЕРЕЯ</a>
+                <a href="#inspire">ОТЗЫВЫ</a>
+                <a href="#contacts">КОНТАКТЫ</a>
+            </nav>
+
+            <button type="button" class="search-icon-btn" aria-label="Search">
+                <i class="fas fa-search"></i>
+            </button>
+        </div>
+
+        <div class="hero-content-wrap">
+            <div class="hero-left">
+                <p class="hero-kicker">A CITY WITH AN INCREDIBLE<br>HISTORY</p>
+                <h1 class="hero-title">VISIT<br>TOKIO</h1>
+
+                <div class="hero-action-icons">
+                    <a href="#tours" class="hero-badge-btn" aria-label="Temples and Tours"><i class="fas fa-torii-gate"></i></a>
+                    <a href="#matsuri" class="hero-badge-btn" aria-label="Featured Experiences"><i class="fas fa-star"></i></a>
+                </div>
+            </div>
+
+            <div class="hero-right-counter" aria-label="Slide Indicator">
+                <span class="slide-active">03</span>
+                <span class="slide-item">04</span>
+                <span class="slide-item">05</span>
+            </div>
+        </div>
+
+        <div class="hero-bottom-cta">
+            <a href="#tours" class="details-link">
+                <span>ПОДРОБНЕЕ</span>
+                <span class="arrow-circle"><i class="fas fa-long-arrow-alt-right"></i></span>
+            </a>
+        </div>
+    </header>
+
+    <!-- 2. Popular Tours Section -->
+    <section id="tours" class="tours-section">
+        <div class="container">
+            <div class="section-header-center">
+                <p class="section-sub">ПОЛУЧИТЕ НЕЗАБЫВАЕМЫЕ ЭМОЦИИ</p>
+                <h2>ПОПУЛЯРНЫЕ ТУРЫ</h2>
+            </div>
+
+            <div class="tours-carousel">
+                <button type="button" class="carousel-arrow prev-arrow" aria-label="Previous Tour">
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+
+                <div class="tours-grid">
+                    <article class="tour-card side-card">
+                        <img src="https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&fit=crop&w=600&q=80" alt="Tour No 1">
+                        <div class="tour-card-overlay">
+                            <h3>ТУР №1</h3>
+                            <p>Традиции и прогулки по старинным улочкам</p>
+                        </div>
+                    </article>
+
+                    <article class="tour-card center-card">
+                        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80" alt="Tour No 2">
+                        <div class="tour-card-overlay">
+                            <h3>ТУР №2</h3>
+                            <p>Погрузитесь в атмосферу древних замков и садов</p>
+                        </div>
+                    </article>
+
+                    <article class="tour-card side-card">
+                        <img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=600&q=80" alt="Tour No 3">
+                        <div class="tour-card-overlay">
+                            <h3>ТУР №3</h3>
+                            <p>Цветение сакуры и современный ритм города</p>
+                        </div>
+                    </article>
+                </div>
+
+                <button type="button" class="carousel-arrow next-arrow" aria-label="Next Tour">
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Matsuri Gion Section -->
+    <section id="matsuri" class="matsuri-section">
+        <div class="container">
+            <div class="matsuri-panel">
+                <div class="matsuri-left">
+                    <div class="matsuri-brand">
+                        <span class="matsuri-red-dot" aria-hidden="true"></span>
+                        <div>
+                            <h2>MATSURI</h2>
+                            <div class="matsuri-sub-row">
+                                <span>GION</span>
+                                <small>IT'S TIME TO GO!</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p class="matsuri-desc">
+                        The festival in Kyoto originated in 869 as a ritual to appease the gods and stop an epidemic that had spread throughout the city.
+                    </p>
+
+                    <div class="matsuri-quote">会很有趣的。</div>
+
+                    <a href="#contacts" class="ticket-link">
+                        <span>купить билет</span>
+                        <span class="ticket-line" aria-hidden="true"></span>
+                        <span class="ticket-dot" aria-hidden="true"></span>
+                    </a>
+                </div>
+
+                <div class="matsuri-right">
+                    <div class="matsuri-photo">
+                        <img src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&w=800&q=80" alt="Matsuri evening lanterns">
+                    </div>
+                    <div class="matsuri-photo">
+                        <img src="https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?auto=format&fit=crop&w=800&q=80" alt="Matsuri festival parade">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Travel and Inspire Section -->
+    <section id="inspire" class="inspire-section">
+        <div class="container">
+            <div class="inspire-layout">
+                <div class="inspire-left">
+                    <h2>TRAVEL AND<br>INSPIRE YOUR<br>LIFE</h2>
+
+                    <button type="button" id="inspireVideoBtn" class="watch-video-btn">
+                        <span class="play-circle"><i class="fas fa-play"></i></span>
+                        <span>смотреть видео</span>
+                    </button>
+
+                    <div id="gallery" class="inspire-thumbs">
+                        <img src="https://images.unsplash.com/photo-1578637387939-43a52563008c?auto=format&fit=crop&w=400&q=80" alt="Nature wildlife">
+                        <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=400&q=80" alt="Travel moments">
+                    </div>
+                </div>
+
+                <div class="inspire-right">
+                    <div class="deer-frame">
+                        <img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=800&q=80" alt="Nara park scenery">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Video Modal -->
+        <div id="videoModal" class="video-modal" aria-hidden="true">
+            <div class="video-modal-content">
+                <button type="button" id="closeVideoModal" class="close-modal-btn" aria-label="Close Video">&times;</button>
+                <video id="inspirePlayer" controls playsinline>
+                    <source src="https://assets.mixkit.co/videos/preview/mixkit-aerial-view-of-city-traffic-by-the-sea-41566-large.mp4" type="video/mp4">
+                    <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Footer -->
+    <footer id="contacts" class="site-footer">
+        <div class="container footer-inner">
+            <a href="#contacts" class="footer-contact-link">Связаться со<br>МНОЙ</a>
+
+            <div class="footer-right">
+                <a href="#" class="tg-circle-btn" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+                <div class="footer-legal">
+                    <a href="#">публичная оферта</a>
+                    <a href="#">политика конфиденциальности</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const videoBtn = document.getElementById('inspireVideoBtn');
+        const videoModal = document.getElementById('videoModal');
+        const closeModalBtn = document.getElementById('closeVideoModal');
+        const player = document.getElementById('inspirePlayer');
+
+        if (videoBtn && videoModal && closeModalBtn && player) {
+            videoBtn.addEventListener('click', () => {
+                videoModal.classList.add('open');
+                videoModal.setAttribute('aria-hidden', 'false');
+                player.play().catch(() => {});
+            });
+
+            const closeModal = () => {
+                videoModal.classList.remove('open');
+                videoModal.setAttribute('aria-hidden', 'true');
+                player.pause();
+            };
+
+            closeModalBtn.addEventListener('click', closeModal);
+            videoModal.addEventListener('click', (e) => {
+                if (e.target === videoModal) closeModal();
+            });
+        }
+    </script>
+
+</body>
+</html>

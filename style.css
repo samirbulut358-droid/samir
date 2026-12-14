@@ -1,0 +1,733 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #263149;
+    color: #ffffff;
+    -webkit-text-size-adjust: 100%;
+}
+
+img,
+video {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding-inline: clamp(16px, 4vw, 32px);
+}
+
+/* 1. Hero Section */
+.hero-section {
+    position: relative;
+    width: 100%;
+    min-height: min(92vh, 840px);
+    background:
+        linear-gradient(180deg, rgba(22, 27, 42, 0.45) 0%, rgba(22, 27, 42, 0.25) 55%, rgba(38, 49, 73, 0.96) 100%),
+        url('https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: clamp(16px, 2.8vw, 26px) clamp(16px, 4vw, 48px) clamp(24px, 4vw, 38px);
+    gap: 24px;
+}
+
+.top-bar {
+    width: 100%;
+    max-width: 1220px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+}
+
+.brand-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.red-circle {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background-color: #e52222;
+    flex-shrink: 0;
+}
+
+.brand-text {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: clamp(10px, 2.2vw, 26px);
+}
+
+.main-nav a {
+    color: rgba(255, 255, 255, 0.9);
+    text-decoration: none;
+    font-size: clamp(9.5px, 0.95vw, 11px);
+    font-weight: 500;
+    letter-spacing: 0.6px;
+    transition: color 0.25s ease;
+    white-space: nowrap;
+}
+
+.main-nav a:hover {
+    color: #ff6b6b;
+}
+
+.search-icon-btn {
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    font-size: 14px;
+    cursor: pointer;
+    padding: 6px;
+    transition: opacity 0.25s ease;
+}
+
+.search-icon-btn:hover {
+    opacity: 0.7;
+}
+
+.hero-content-wrap {
+    width: 100%;
+    max-width: 1220px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.hero-left {
+    max-width: 680px;
+}
+
+.hero-kicker {
+    font-size: clamp(9.5px, 1vw, 11px);
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    line-height: 1.4;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 10px;
+}
+
+.hero-title {
+    font-size: clamp(2.5rem, 7vw, 5.5rem);
+    font-weight: 800;
+    line-height: 0.98;
+    letter-spacing: clamp(1px, 0.3vw, 3px);
+    color: #ffffff;
+    text-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    margin-bottom: clamp(18px, 3vw, 28px);
+}
+
+.hero-action-icons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.hero-badge-btn {
+    width: 28px;
+    height: 28px;
+    border-radius: 4px;
+    background-color: rgba(255, 255, 255, 0.88);
+    color: #263149;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 13px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.hero-badge-btn:hover {
+    background-color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.hero-right-counter {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+    font-weight: 700;
+    user-select: none;
+}
+
+.slide-active {
+    font-size: clamp(1.3rem, 2.2vw, 1.85rem);
+    color: #ffffff;
+    line-height: 1;
+}
+
+.slide-item {
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.65);
+    line-height: 1;
+}
+
+.hero-bottom-cta {
+    width: 100%;
+    max-width: 1220px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.details-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.arrow-circle {
+    width: 34px;
+    height: 22px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.details-link:hover .arrow-circle {
+    transform: translateX(4px);
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+/* 2. Popular Tours Section */
+.tours-section {
+    background-color: #263149;
+    padding: clamp(56px, 8vw, 92px) 0;
+}
+
+.section-header-center {
+    text-align: center;
+    margin-bottom: clamp(32px, 5vw, 52px);
+}
+
+.section-sub {
+    font-size: clamp(9.5px, 1vw, 11px);
+    font-weight: 500;
+    letter-spacing: 1.2px;
+    color: rgba(255, 255, 255, 0.75);
+    margin-bottom: 6px;
+}
+
+.section-header-center h2 {
+    font-size: clamp(1.35rem, 2.8vw, 2.15rem);
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    color: #ffffff;
+}
+
+.tours-carousel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(10px, 2vw, 24px);
+}
+
+.tours-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr) minmax(0, 0.85fr);
+    gap: clamp(12px, 2vw, 22px);
+    align-items: center;
+    width: 100%;
+    max-width: 960px;
+}
+
+.tour-card {
+    position: relative;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.35);
+    min-width: 0;
+}
+
+.tour-card.side-card {
+    aspect-ratio: 4 / 5;
+}
+
+.tour-card.center-card {
+    aspect-ratio: 3 / 4;
+}
+
+.tour-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.tour-card:hover img {
+    transform: scale(1.05);
+}
+
+.tour-card-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(16, 22, 36, 0.08) 45%, rgba(12, 16, 28, 0.88) 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: clamp(12px, 2vw, 22px);
+    text-align: center;
+}
+
+.tour-card-overlay h3 {
+    font-size: clamp(13px, 1.5vw, 18px);
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    margin-bottom: 4px;
+}
+
+.tour-card-overlay p {
+    font-size: clamp(9.5px, 1vw, 11.5px);
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.82);
+}
+
+.carousel-arrow {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    background: transparent;
+    color: rgba(255, 255, 255, 0.8);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+    font-size: 12px;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.carousel-arrow:hover {
+    background-color: #ffffff;
+    color: #263149;
+}
+
+/* 3. Matsuri Gion Section */
+.matsuri-section {
+    background-color: #263149;
+    padding: clamp(24px, 4vw, 48px) 0 clamp(56px, 8vw, 92px);
+}
+
+.matsuri-panel {
+    background-color: #d6d9df;
+    color: #1c2230;
+    border-radius: 3px;
+    padding: clamp(22px, 4vw, 44px);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    gap: clamp(20px, 3.5vw, 42px);
+    align-items: stretch;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+}
+
+.matsuri-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+    min-width: 0;
+}
+
+.matsuri-brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.matsuri-red-dot {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: #e52222;
+    flex-shrink: 0;
+}
+
+.matsuri-brand h2 {
+    font-size: clamp(1.6rem, 3vw, 2.4rem);
+    font-weight: 800;
+    letter-spacing: 1px;
+    line-height: 1;
+    color: #161b26;
+}
+
+.matsuri-sub-row {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin-top: 4px;
+}
+
+.matsuri-sub-row span {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+}
+
+.matsuri-sub-row small {
+    font-size: 9px;
+    font-weight: 600;
+    color: #6b7280;
+    letter-spacing: 0.5px;
+}
+
+.matsuri-desc {
+    font-size: clamp(13px, 1.15vw, 14.5px);
+    line-height: 1.5;
+    color: #242b3a;
+    max-width: 390px;
+}
+
+.matsuri-quote {
+    font-family: 'Noto Sans SC', sans-serif;
+    font-size: clamp(1.4rem, 2.5vw, 2.15rem);
+    font-weight: 700;
+    color: #161b26;
+    text-align: right;
+    line-height: 1.2;
+}
+
+.ticket-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #1c2230;
+    font-size: 11px;
+    font-weight: 500;
+    width: fit-content;
+}
+
+.ticket-line {
+    width: 36px;
+    height: 1px;
+    background-color: #1c2230;
+}
+
+.ticket-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background-color: #e52222;
+}
+
+.matsuri-right {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(14px, 2vw, 20px);
+    min-width: 0;
+}
+
+.matsuri-photo {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 2px;
+}
+
+.matsuri-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* 4. Travel and Inspire Section */
+.inspire-section {
+    position: relative;
+    width: 100%;
+    background:
+        linear-gradient(180deg, rgba(38, 49, 73, 0.88) 0%, rgba(30, 38, 56, 0.78) 55%, rgba(38, 49, 73, 0.95) 100%),
+        url('https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+    padding: clamp(56px, 8vw, 92px) 0;
+}
+
+.inspire-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    gap: clamp(24px, 4vw, 48px);
+    align-items: center;
+}
+
+.inspire-left {
+    min-width: 0;
+}
+
+.inspire-left h2 {
+    font-size: clamp(1.85rem, 3.8vw, 3rem);
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: clamp(18px, 3vw, 26px);
+}
+
+.watch-video-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-bottom: clamp(28px, 4vw, 46px);
+}
+
+.play-circle {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.75);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 9px;
+    padding-left: 2px;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.watch-video-btn:hover .play-circle {
+    background-color: #ffffff;
+    color: #263149;
+}
+
+.inspire-thumbs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 180px));
+    gap: clamp(12px, 2vw, 20px);
+}
+
+.inspire-thumbs img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 2px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+.inspire-right {
+    display: flex;
+    justify-content: center;
+    min-width: 0;
+}
+
+.deer-frame {
+    position: relative;
+    width: min(100%, 380px);
+    aspect-ratio: 4 / 5;
+    padding: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.65);
+}
+
+.deer-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Video Modal */
+.video-modal {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.85);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 999;
+}
+
+.video-modal.open {
+    display: flex;
+}
+
+.video-modal-content {
+    position: relative;
+    width: min(100%, 860px);
+    background-color: #000000;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.video-modal-content video {
+    width: 100%;
+    max-height: 75vh;
+}
+
+.close-modal-btn {
+    position: absolute;
+    top: 10px;
+    right: 14px;
+    background: rgba(0, 0, 0, 0.6);
+    color: #ffffff;
+    border: none;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    font-size: 22px;
+    line-height: 1;
+    cursor: pointer;
+    z-index: 2;
+}
+
+/* 5. Footer */
+.site-footer {
+    background-color: #263149;
+    padding: clamp(24px, 3.5vw, 36px) 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.footer-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px 24px;
+}
+
+.footer-contact-link {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.footer-contact-link:hover {
+    text-decoration: underline;
+}
+
+.footer-right {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.tg-circle-btn {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    color: #263149;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 12px;
+    flex-shrink: 0;
+}
+
+.footer-legal {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.footer-legal a {
+    color: rgba(255, 255, 255, 0.72);
+    text-decoration: none;
+    font-size: 9.5px;
+    font-weight: 300;
+}
+
+.footer-legal a:hover {
+    color: #ffffff;
+}
+
+/* Breakpoints: Planshet va Katta mobil ekranlar */
+@media (max-width: 900px) {
+    .matsuri-panel,
+    .inspire-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .matsuri-quote {
+        text-align: left;
+    }
+
+    .inspire-thumbs {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        max-width: 420px;
+    }
+}
+
+/* Breakpoints: Telefon ekranlari (<= 640px) */
+@media (max-width: 640px) {
+    .hero-content-wrap {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-right-counter {
+        flex-direction: row;
+        align-items: baseline;
+        gap: 10px;
+    }
+
+    .tours-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .tour-card.side-card,
+    .tour-card.center-card {
+        aspect-ratio: 16 / 10;
+    }
+
+    .carousel-arrow {
+        display: none;
+    }
+
+    .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
